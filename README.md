@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Roberto Cornejo 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;iOS+%E2%80%A2+Web+%E2%80%A2+AI+Development;From+mainframes+to+modern+apps;CS+%40+Angelo+State+%7C+Dec+2026" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Engineer;iOS+%E2%80%A2+Web+%E2%80%A2+AI+Development;From+mainframes+to+modern+apps;CS+%40+Angelo+State+%7C+Dec+2026" alt="Typing SVG" />
 </p>
 
 <p align="center">
